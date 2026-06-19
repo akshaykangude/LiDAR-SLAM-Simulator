@@ -116,7 +116,7 @@ This simulator lets you see every step of the process in real time — the laser
 │                                      │ Zone: Yellow       1.5   │
 │   ══ teal dots = LiDAR hits ══       │ Zone: Red          0.6   │
 │   ── orange line = A* path ──        │                          │
-│   ✛ red cross = goal marker         │ Scan #           1042    │
+│    + red cross = goal marker         │ Scan #           1042    │
 │                                      │ Hits              360    │
 │   [occupancy grid fills as           │ Fwd dist        1.23m    │
 │    robot moves and scans]            │ Zone             WARN    │
